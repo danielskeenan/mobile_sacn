@@ -67,9 +67,9 @@ if (SENTRY_DSN)
             RENAME "${CRASHPAD_HANDLER_FILENAME}"
     )
     if (CMAKE_SYSTEM_NAME STREQUAL "Windows")
-        # The crash handler requires zlib1.dll which is not otherwise referenced anywhere.
+        # The crash handler requires libz.dll which is not otherwise referenced anywhere.
         install(
-                FILES "$<TARGET_FILE_DIR:sentry_crashpad::crashpad_handler>/zlib1.dll"
+                FILES "$<TARGET_FILE_DIR:sentry_crashpad::crashpad_handler>/libz.dll"
                 TYPE BIN
         )
     endif ()
