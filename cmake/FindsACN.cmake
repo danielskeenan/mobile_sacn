@@ -1,4 +1,4 @@
-set(sACN_VERSION "4.0.0.6")
+set(sACN_VERSION "4.0.0.7")
 
 include(FetchContent)
 FetchContent_Declare(sACN
