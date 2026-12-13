@@ -1,24 +1,31 @@
 {
-  "name" : "mobile-sacn",
-  "version-string" : "1.0.0",
-  "builtin-baseline" : "5bf0c55239da398b8c6f450818c9e28d36bf9966",
-  "dependencies" : [ {
-    "name" : "spdlog",
-    "version>=" : "1.17.0"
-  }, {
-    "name" : "flatbuffers",
-    "version>=" : "25.12.19"
-  }, {
-    "name" : "nayuki-qr-code-generator",
-    "version>=" : "1.8.0"
-  }, {
-    "name" : "fmt",
-    "version>=" : "12.2.1"
-  }, {
-    "name" : "cpp-httplib",
-    "version>=" : "0.48.0"
-  }, {
-    "name" : "sentry-native",
-    "version>=" : "0.14.2"
-  } ]
+  "name": "mobile-sacn",
+  "version-string": "1.0.0",
+  "builtin-baseline": "d07e37a8b507a250a09696253b41e1a82df0240e",
+  "dependencies": [
+    {
+      "name": "cpp-httplib",
+      "version>=": "0.48.0"
+    },
+    {
+      "name": "flatbuffers",
+      "version>=": "25.12.19"
+    },
+    {
+      "name": "fmt",
+      "version>=": "12.2.1"
+    },
+    {
+      "name": "nayuki-qr-code-generator",
+      "version>=": "1.8.0"
+    },
+    {
+      "name": "sentry-native",
+      "version>=": "0.14.2"
+    },
+    {
+      "name": "spdlog",
+      "version>=": "1.17.0"
+    }
+  ]
 }
