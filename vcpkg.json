@@ -5,7 +5,7 @@
   "dependencies": [
     {
       "name": "cpp-httplib",
-      "version>=": "0.48.0"
+      "version>=": "0.70.0"
     },
     {
       "name": "flatbuffers",
