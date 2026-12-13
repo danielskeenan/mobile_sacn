@@ -147,6 +147,11 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: '3.x'
+      - name: Install System Packages (Linux)
+        if: ${{runner.os == 'Linux'}}
+        run: |
+          sudo apt-get update
+          sudo apt-get -y install libcurl4-openssl-dev uuid-dev libgl1-mesa-dev qt6-base-dev qt6-svg-dev qt6-websockets-dev autoconf autoconf-archive automake libtool
       - uses: actions/setup-node@v6
         with:
           node-version-file: mobile_sacn_webui/package.json
