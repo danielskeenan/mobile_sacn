@@ -31,7 +31,6 @@ jobs:
             cmake_preset: linux-release
           - os: windows-latest
             cmake_preset: windows-release
-            qt_arch: win64_msvc2022_64
     runs-on: ${{matrix.system.os}}
     steps:
       #######################
@@ -71,12 +70,9 @@ jobs:
       - name: Install Qt
         # Don't need this on Linux, as Qt will come from the system package manager above
         if: ${{runner.os != 'Linux'}}
-        uses: jurplel/install-qt-action@v4
+        uses: trollixx/setup-qt@v1
         with:
-          dir: ${{github.workspace}}/.qt
           version: ${{env.QT_VERSION}}
-          arch: ${{matrix.system.qt_arch}}
-          cache: true
           modules: qtwebsockets
       - uses: actions/setup-node@v6
         with:
@@ -152,6 +148,13 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get -y install libcurl4-openssl-dev uuid-dev libgl1-mesa-dev qt6-base-dev qt6-svg-dev qt6-websockets-dev autoconf autoconf-archive automake libtool
+      - name: Install Qt
+        # Don't need this on Linux, as Qt will come from the system package manager above
+        if: ${{runner.os != 'Linux'}}
+        uses: trollixx/setup-qt@v1
+        with:
+          version: ${{env.QT_VERSION}}
+          modules: qtwebsockets
       - uses: actions/setup-node@v6
         with:
           node-version-file: mobile_sacn_webui/package.json
