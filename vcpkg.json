@@ -13,7 +13,7 @@
     "version>=" : "1.8.0"
   }, {
     "name" : "fmt",
-    "version>=" : "12.1.0"
+    "version>=" : "12.2.1"
   }, {
     "name" : "cpp-httplib",
     "version>=" : "0.48.0"
